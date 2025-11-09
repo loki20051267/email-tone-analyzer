@@ -1,0 +1,5 @@
+{
+  "name": "Email Tone Analyzer & Rewriter",
+  "description": "An AI-powered web application that analyzes the tone of an email and rewrites it in a desired tone while preserving the original meaning.",
+  "requestFramePermissions": []
+}
